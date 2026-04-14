@@ -1,0 +1,12 @@
+.env
+.wrangler/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+.DS_Store
+*.local
+AGENT.MD
+template.sh
+data/
