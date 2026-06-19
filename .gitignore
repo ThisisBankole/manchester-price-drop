@@ -11,3 +11,7 @@ AGENT.MD
 template.sh
 data/
 HANDOVER.md
+
+.dev.vars*
+!.dev.vars.example
+!.env.example
