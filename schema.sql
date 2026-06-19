@@ -18,23 +18,26 @@ CREATE TABLE IF NOT EXISTS transactions (
     address_key     TEXT
 );
 
-CREATE TABLE IF NOT EXISTS price_drops (
-    id              INTEGER PRIMARY KEY AUTOINCREMENT,
-    address_key     TEXT,
-    paon            TEXT,
-    saon            TEXT,
-    street          TEXT,
-    postcode        TEXT,
-    town            TEXT,
-    property_type   TEXT,
-    previous_price  INTEGER,
-    previous_date   TEXT,
-    current_price   INTEGER,
-    current_date    TEXT,
-    drop_amount     INTEGER,
-    drop_percent    REAL,
-    detected_at     TEXT
-);
+
+CREATE TABLE price_drops (
+    id                       INTEGER PRIMARY KEY AUTOINCREMENT,
+    address_key              TEXT,
+    current_transaction_id   TEXT,
+    previous_transaction_id  TEXT,
+    paon                     TEXT,
+    saon                     TEXT,
+    street                   TEXT,
+    postcode                 TEXT,
+    town                     TEXT,
+    property_type            TEXT,
+    previous_price           INTEGER,
+    previous_date            TEXT,
+    current_price            INTEGER,
+    sold_date                TEXT,
+    drop_amount              INTEGER,
+    drop_percent             REAL,
+    detected_at              TEXT
+)
 
 CREATE TABLE IF NOT EXISTS sync_log (
     id                      INTEGER PRIMARY KEY AUTOINCREMENT,
